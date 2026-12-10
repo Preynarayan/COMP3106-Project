@@ -70,7 +70,6 @@ data/
   raw/cards/          the 40 original cards (card format: <letter><col><row><H|V>; X = red car; O,P,Q,R = trucks)
   raw/fogleman_rush1000.txt   Fogleman's 1000 hardest puzzles (board string format)
   instances.tsv       the fixed experiment set: name, source, board, optimal depth, component size
-results/              CSV outputs, tables, figures
 tests/                pytest unit tests
 ```
 
